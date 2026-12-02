@@ -36,7 +36,7 @@ languages:
 
 
           [ 📚 Dilettante ] • [ 🎶 Melómano ]"
-        nowPlaying: "https://img.shields.io/endpoint?url=https%3A%2F%2Flistening.rooyca.workers.dev%2Fv1%2Flast%2Frooyca&style=flat&logo=spotify&label=Playing&color=black&labelColor=darkslategray"
+        # nowPlaying: "https://img.shields.io/endpoint?url=https%3A%2F%2Flistening.rooyca.workers.dev%2Fv1%2Flast%2Frooyca&style=flat&logo=spotify&label=Playing&color=black&labelColor=darkslategray"
         imageUrl: "https://avatars.githubusercontent.com/u/42101257?v=4"
         imageTitle: profile
 
@@ -76,7 +76,7 @@ languages:
 
 
           [ 📚 Dilettante ] • [ 🎶 Melomaniac ] "
-        nowPlaying: "https://img.shields.io/endpoint?url=https%3A%2F%2Flistening.rooyca.workers.dev%2Fv1%2Flast%2Frooyca&style=flat&logo=spotify&label=Playing&color=black&labelColor=darkslategray"
+        # nowPlaying: "https://img.shields.io/endpoint?url=https%3A%2F%2Flistening.rooyca.workers.dev%2Fv1%2Flast%2Frooyca&style=flat&logo=spotify&label=Playing&color=black&labelColor=darkslategray"
         imageUrl: "https://avatars.githubusercontent.com/u/42101257?v=4"
         imageTitle: profile
 
